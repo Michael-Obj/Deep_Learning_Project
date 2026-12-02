@@ -1,0 +1,24 @@
+{
+  "message": "Are we still meeting for lunch tomorrow?",
+  "spam_score": 0.04061408340930939,
+  "threshold": 0.76,
+  "prediction": "ham",
+  "model": "cnn_aug",
+  "note": "Model score is not a calibrated real-world spam probability."
+}
+{
+  "message": "Congratulations! Claim your free cash prize now!",
+  "spam_score": 0.08802302926778793,
+  "threshold": 0.76,
+  "prediction": "ham",
+  "model": "cnn_aug",
+  "note": "Model score is not a calibrated real-world spam probability."
+}
+{
+  "message": "Congratulations! Claim your fr33 cash pr-ize now!",
+  "spam_score": 0.21638183295726776,
+  "threshold": 0.76,
+  "prediction": "ham",
+  "model": "cnn_aug",
+  "note": "Model score is not a calibrated real-world spam probability."
+}

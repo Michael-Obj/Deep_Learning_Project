@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+  "conflicting_rows_excluded": 0,
+  "conflicting_unique_texts": 0,
+  "duplicates_removed": 403,
+  "exact_unique_texts": 5171,
+  "fingerprint": {
+    "test": "15f2513294fedf75cc1fa56a8d84c9143f867a8418c939c25af8122c929a5583",
+    "train": "06eb50f251a8faf19db13b05f60f8cd35f839454697d063805b52e41693e7d99",
+    "validation": "67005e3b42b1f89e175127f8b19017f5413607d5fe723c70aa38718dc7bcdd81"
+  },
+  "group_rule": "normalized templates + char3-5 cosine >=0.92, length ratio >=0.8; transitive components",
+  "groups": 5002,
+  "largest_group": 12,
+  "malformed_lines": [],
+  "raw_class_counts": {
+    "0": 4827,
+    "1": 747
+  },
+  "raw_valid_rows": 5574,
+  "seed": 2026,
+  "source": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+  "split_rule": "StratifiedGroupKFold20: folds0-2 test,3-5 validation,6-19 training",
+  "splits": {
+    "test": {
+      "groups": 746,
+      "ham": 678,
+      "messages": 777,
+      "spam": 99
+    },
+    "train": {
+      "groups": 3506,
+      "ham": 3162,
+      "messages": 3620,
+      "spam": 458
+    },
+    "validation": {
+      "groups": 750,
+      "ham": 678,
+      "messages": 774,
+      "spam": 96
+    }
+  },
+  "usable_rows": 5171
+}

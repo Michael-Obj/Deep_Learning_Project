@@ -1,0 +1,6 @@
+Version0.1.1 regression safeguards and synthetic end-to-end fixture
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.352s
+
+OK

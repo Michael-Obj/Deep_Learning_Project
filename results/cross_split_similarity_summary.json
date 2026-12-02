@@ -1,0 +1,23 @@
+{
+  "counts_at_or_above": {
+    "0.8": 38,
+    "0.9": 15,
+    "0.92": 7,
+    "0.95": 1,
+    "0.99": 0
+  },
+  "held_messages": 777,
+  "interpretation": "Descriptive similarity only; IDF differs from duplicate grouping; not a leakage certificate.",
+  "quantiles": {
+    "0": 0.0816018718804456,
+    "0.25": 0.2095854801876645,
+    "0.5": 0.2720771331582508,
+    "0.75": 0.3863235055591752,
+    "0.9": 0.5795291261292161,
+    "0.95": 0.790356715102793,
+    "0.99": 0.9158039031989073,
+    "1": 0.9552002194431084
+  },
+  "representation": "training-fitted TF-IDF char3-5 on normalized grouping templates",
+  "training_messages": 3620
+}

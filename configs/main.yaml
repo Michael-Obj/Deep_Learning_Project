@@ -1,0 +1,14 @@
+# Full accepted-proposal protocol. Do not change after final evaluation.
+name: main
+search_limit: 12
+training_seeds: [17, 29, 43]
+alteration_seed: 2718
+augmentation_seed: 31415
+threads: 2
+embedding_dim: 32
+max_length_cap: 512
+batch_size: 64
+max_epochs: 25
+patience: 4
+bootstrap_repetitions: 2000
+bootstrap_seed: 411

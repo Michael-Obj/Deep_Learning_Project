@@ -1,0 +1,14 @@
+# Pipeline validation only: do not present these results as the full study.
+name: development
+search_limit: 1
+training_seeds: [17]
+alteration_seed: 2718
+augmentation_seed: 31415
+threads: 2
+embedding_dim: 16
+max_length_cap: 256
+batch_size: 128
+max_epochs: 3
+patience: 2
+bootstrap_repetitions: 100
+bootstrap_seed: 411

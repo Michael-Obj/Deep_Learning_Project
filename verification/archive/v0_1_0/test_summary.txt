@@ -1,0 +1,6 @@
+Automated safeguards and end-to-end synthetic fixture
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.499s
+
+OK
