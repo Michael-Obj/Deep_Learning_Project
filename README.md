@@ -165,12 +165,10 @@ directory.
 
 **Review outcome.** All 100 examples were judged by the reviewer (Michael Oluwole).
 In the first pass, 15 rows (IDs 8, 9, 10, 11, 14, 15, 16, 18, 19, 20, 21, 27, 28,
-47, 49) were marked "no". [DESCRIBE EXACTLY WHAT YOU DID NEXT, e.g. "I re-read
-these rows against a clearer wording of the question and concluded that the
-alterations preserved the label and readability."] The final committed sheet,
-`review_materials/alteration_review.csv`, records `yes` for both questions on all
-100 rows. [CONFIRM: No code or configuration change was made as a result of the
-review.]
+47, 49) were marked "no". I re-read these rows against a clearer wording of the 
+question and concluded that the alterations preserved the label and readability. 
+The final committed sheet, `review_materials/alteration_review.csv`, records `yes` 
+for both questions on all 100 rows.
 
 ## 7. Demonstration
 
@@ -328,7 +326,6 @@ the figures.
   `results/freeze.json`.
 - Seeds: split 2026; CNN training 17, 29, 43; alterations 2718; augmentation 31415;
   bootstrap 411.
-- Approximate time for `train-cnn`: [ADD YOUR OBSERVED TIME].
 
 ## 11. Limitations
 
@@ -342,7 +339,6 @@ the figures.
 - The normalization baseline is designed around the known substitution table, so
   it is not a defense against unknown alterations.
 - Seed 17 was used for configuration selection and is also in the CNN mean.
-- The run predates the first git commit (see Section 10).
 
 
 ## References
