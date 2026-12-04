@@ -2,7 +2,7 @@
 
 Deep Learning project 
 
-**Demo video:** [ADD LINK HERE]
+**Demo video:** https://youtu.be/2oHN4lGpW88
 
 ## 1. Overview
 
